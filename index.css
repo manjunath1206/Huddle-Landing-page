@@ -1,0 +1,89 @@
+body{
+    background-color: hsl(257, 40%, 49%);
+    background-image: url(./images/bg-desktop.svg);
+
+    
+
+}
+header img{
+   width: 12%;
+   margin-left: 6%;
+   margin-top: 3%;
+}
+.main{
+    
+    display:grid;
+    grid-template-columns: 700px 600px;
+    grid-template-rows: 450px;
+    justify-content:space-around;
+    margin-top: 5%;
+
+   
+    /* background-color: aqua;  */
+    gap:3%;
+}
+.left{ 
+    margin-left: 10%;
+}
+.left img{
+    height: 450px;
+    width: 700px;
+}
+.right{
+     
+     position: relative;
+     margin-left: 7%;
+}
+.in{
+   
+    position: absolute;
+    align-items: center;
+    width: 60%;
+    top: 10%;
+    left: 2%;
+    height: 25%;
+    font-family: "Poppins";
+    font-size:smaller;
+    color: white;
+
+}
+.para{
+    
+    position: absolute;
+    width: 71%;
+    top: 33%;
+    left: 2%;
+    height: 25%;
+    align-items: center;
+    font-family: "Open Sans";
+    font-size: smaller;
+    font-weight:300 ;
+    color: rgba(255, 255, 255, 0.814);
+}
+button{
+    position: absolute;
+    top:55% ;
+    left: 2%;
+    width: 25%;
+    height: 10%;
+    border-radius: 30px;
+    border: none;
+    box-shadow: 0px 2px 10px black;
+    color:  hsl(257, 40%, 49%);;
+}
+button:active{
+    background-color:  hsl(300, 69%, 71%);
+    color: white;
+     border: none;
+    
+}
+footer{
+    display: flex;
+    justify-content:end;
+    width: 85%;
+    /* flex-wrap: wrap; */
+   
+}
+footer img{
+    width: 40px;
+}
